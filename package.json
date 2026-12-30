@@ -1,0 +1,43 @@
+{
+  "name": "classmate-reimagined",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server.js",
+    "models": "node scripts/models.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "motion": "node scripts/motion.mjs",
+    "exteriors": "node scripts/exteriors.mjs",
+    "banners": "node scripts/banners.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/caveat": "^6.0.1",
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource-variable/inter-tight": "^6.0.1",
+    "@fontsource-variable/playfair-display": "^6.0.1",
+    "@react-three/fiber": "^9.8.2",
+    "compression": "^1.8.2",
+    "express": "^5.3.0",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@vitejs/plugin-react": "^6.4.0",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "lighthouse": "^13.9.1",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.6"
+  }
+}

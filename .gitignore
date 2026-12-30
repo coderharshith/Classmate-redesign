@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.work/
+test-results/
+*.blend1
+.env*
+
+# Local delivery archives and rendered films
+/Classmate-*.zip
+/portfolio/*.mp4
+
